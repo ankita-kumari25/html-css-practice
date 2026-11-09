@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        img{
+            margin-left: 10px;
+        }
+        div{
+            border: 1px solid black;
+        }
+        img{
+            margin: 10px;
+        }
+       /* .image2{
+            top: 100px;  ( not usable because on image it work as static property)
+         }*/
+
+         .Image2 {
+          /*  position: relative;
+            top: 100px;
+            left:200px;*/
+
+           /* position: absolute;
+            top: 100px;*/
+         }
+
+         .container{
+            position: relative;
+            height: 8000px;
+            background-color: beige;
+         }
+
+         .Image4{
+            position: fixed;
+
+         }
+
+         .Image3{
+            position: sticky;
+            top: 100px;
+         }
+
+         .box{
+            background-color: aquamarine;
+            height: 5000px;
+         }
+    </style>
+</head>
+<body>
+    
+    <div class="container">
+
+        <img 
+        src="Ankita Image.jpeg" 
+        alt="Ankita"
+        width="300px"
+        height="300px"
+        class="Image1"
+        />
+
+        <img 
+        src="Draw1.jpeg" 
+        alt="Ankita"
+        width="300px"
+        height="300px"
+        class="Image2"
+        />
+
+        <img 
+        src="Draw2.jpeg" 
+        alt="Ankita"
+        width="300px"
+        height="300px"
+        class="Image3"
+        />
+
+        <img 
+        src="Draw3.jpeg" 
+        alt="Ankita"
+        width="300px"
+        height="300px"
+        class="Image4"
+        />
+
+    </div>
+
+   <div class="box">
+
+   </div>
+
+</body>
+</html>
